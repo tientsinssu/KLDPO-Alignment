@@ -1,0 +1,15 @@
+# Apple MLX Environment
+mlx
+mlx-lm
+numpy
+pandas
+matplotlib
+seaborn
+tqdm
+
+# Colab T4 / PyTorch Baselines
+torch
+transformers
+peft
+trl
+datasets

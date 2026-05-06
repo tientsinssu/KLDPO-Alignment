@@ -1,0 +1,24 @@
+# Model Weights
+*.safetensors
+*.bin
+*.pth
+*.pt
+
+# Datasets
+*.jsonl
+*.npy
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment & Logs
+checkpoints/
+logs/
+.env
+venv/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
